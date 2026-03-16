@@ -1,15 +1,13 @@
-public class UC1 {
-    public static void main(String[] args){
-        System.out.println("=======================================");
-        System.out.println("     PALINDROME CHECKER APPLICATION");
-        System.out.println("=======================================");
-        System.out.println("Version : 1.0");
-        System.out.println("Author  : Developer");
-        System.out.println("---------------------------------------");
-        System.out.println("Welcome to the Palindrome Checker App!");
-        System.out.println("This application will validate whether");
-        System.out.println("a given string is a palindrome.");
-        System.out.println("---------------------------------------");
-        System.out.println("Starting application....");
+public class PalindromeCheckerApp {
+    public static void main(String[] args) {
+        // Step 10: Initial logic for Palindrome checking
+        String word = "madam";
+        String reversedWord = new StringBuilder(word).reverse().toString();
+
+        if (word.equals(reversedWord)) {
+            System.out.println(word + " is a palindrome.");
+        } else {
+            System.out.println(word + " is not a palindrome.");
+        }
     }
 }
